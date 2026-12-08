@@ -10,6 +10,8 @@
 </x-setup.header>
 
 <div class="mt-6 px-6 sm:px-8 pb-6 sm:pb-8 space-y-6 text-sm text-gray-700 dark:text-gray-300">
+    <p>{!! __('These steps are derived from :link, which covers each one in more detail.', ['link' => $a('https://github.com/GAM-team/GAM/wiki/How-to-Install-GAM7', __('GAM\'s install guide'))]) !!}</p>
+
     <section class="space-y-2">
         <h2 class="font-semibold text-gray-900 dark:text-gray-100">{{ __('Already use GAM?') }}</h2>
         <p>{!! __('The three files are in its config folder (:dir unless you set :var). Skip to step 6.', ['dir' => $c('~/.gam'), 'var' => $c('GAMCFGDIR')]) !!}</p>
@@ -62,6 +64,5 @@
             <li>{!! __('Find the files in GAM\'s config folder: :mac on a Mac or Linux, :win on Windows.', ['mac' => $c('~/.gam'), 'win' => $c('C:\Users\<you>\.gam')]) !!}</li>
             <li>{{ __('Under Settings → GAM, upload oauth2.txt, oauth2service.json and client_secrets.json, then click Check connection.') }}</li>
         </ol>
-        <p>{!! __('Stuck? :link covers each step in more detail.', ['link' => $a('https://github.com/GAM-team/GAM/wiki/How-to-Install-GAM7', __('GAM\'s install guide'))]) !!}</p>
     </section>
 </div>
